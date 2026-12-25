@@ -1,4 +1,4 @@
-# DSH Gamepad Push-to-Talk
+# DSH（DeepSeek Harness）手柄语音输入与对话导航插件：按住说话、取消生成、滚动
 
 为良值 IINE Gamebrick Mini（L1161/L1162，C 档 XInput）提供 DSH 手柄操作。
 
@@ -47,3 +47,6 @@ window.__DSHGamepadPTT__.state()
 
 - MIT 许可；仓库仅包含插件源码、清单与模拟自测，不含 DSH 本体、用户数据或第三方依赖产物。
 - 兼容性以源码 `package.json` 中 `engines.dsh` 为准；DSH 更新后若客户端 API 或语音输入插件变化需适配。手柄硬件/XInput 映射未由 CI 或真实麦克风端到端验证，`node selftest.mjs` 为 DOM/状态机模拟。
+
+
+> 本仓库名为 `deepseek-harness-gamepad-ptt`；插件包标识 `@local/dsh-gamepad-ptt` 与已有配置保持兼容。
