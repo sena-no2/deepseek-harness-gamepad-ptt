@@ -1,0 +1,3 @@
+- insert:
+    - id: gamepad-ptt
+      name: '@local/dsh-gamepad-ptt'
